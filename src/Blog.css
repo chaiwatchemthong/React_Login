@@ -1,0 +1,58 @@
+/* พื้นหลัง */
+.blog-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #667eea, #764ba2);
+}
+
+/* กล่อง Card */
+.blog-card {
+  background-color: white;
+  padding: 50px;
+  border-radius: 25px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.blog-title {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+/* ข้อความ */
+.blog-text {
+  color: #666;
+  font-size: 18px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* icon */
+.blog-icon {
+  font-size: 80px;
+  margin-bottom: 30px;
+}
+
+/* ปุ่ม logout */
+.logout-btn {
+  padding: 14px 20px;
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(to right, #ff416c, #ff4b2b);
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover */
+.logout-btn:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
